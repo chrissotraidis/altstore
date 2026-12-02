@@ -22,7 +22,7 @@ The catalog's downloads and metadata have been checked. Installation and updates
 
 ## Apps
 
-The catalog uses the latest published iPhone/iPad releases. Release labels are retained where applicable; each project documents its known issues.
+The catalog lists the release shown for each app. Newer previews are published on each project's releases page (CaesarPad 0.1.1 Preview 3 and PeonPad 0.1.1 Preview 4) and will be added here after they are tested through this source. Each project documents its known issues.
 
 | App | What it is | Selected release | Device / minimum OS |
 | --- | --- | --- | --- |
