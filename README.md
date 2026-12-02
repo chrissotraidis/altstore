@@ -64,6 +64,10 @@ Pushing application code or publishing a GitHub Release does not automatically c
 
 Icons and screenshots link to pinned commits in the original repositories. Screenshots are existing iPad captures.
 
+## License
+
+The catalog and scripts in this repository are released under the [MIT License](LICENSE). Each listed app keeps its own license.
+
 ## Support my work
 
 If you enjoy my work, you can optionally [support me on Patreon](https://www.patreon.com/cw/ChrisSotraidis). All apps and updates in this catalog remain freely available. Supporting is never required.
