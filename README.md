@@ -37,7 +37,7 @@ The catalog currently lists 2 apps.
 
 Game data is not included in these downloads. Use each project's setup guide for its supported files and import process. Optional mods and texture packs may need separate installation.
 
-Open the app's linked GitHub repository for controls, known issues, credits, licenses and support. For a broken source listing or download link, [open an issue here](https://github.com/chrissotraidis/altstore/issues). For an app crash or gameplay problem, use that app's issue tracker.
+Open the app's linked GitHub repository for controls, known issues, credits, licenses and support. For a broken source listing or download link, [open an issue here](https://github.com/chrissotraidis/altstore/issues). For an app crash or gameplay problem, use that app's issue tracker. For questions and news, [join the Discord](https://discord.gg/xwHfUD2bxW).
 
 Back up saves before changing signing or installation setups. Update existing apps in place using the same signing identity; uninstalling can remove their data.
 
